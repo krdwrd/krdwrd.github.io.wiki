@@ -61,8 +61,8 @@ Firefox [AddOn Add-on], without install,
 AnnotationFormat specifies how KrdWrd stores annotations in the DOM.
 
 ==== DOM ====
-KrdWrd stores annotations by injecting {{{krdwrd-tag-X}}} css classes into
-document blocks by appending to their {{{className}}} (just {{{class}}} in
+KrdWrd stores annotations by injecting <code>krdwrd-tag-X</code> css classes into
+document blocks by appending to their <code>className</code> (just <code>class</code> in
 html). Where X is one of
  * 1 - spam (aka. boilerplate)
  * 2 - neutral (captions, etc.)
@@ -70,7 +70,7 @@ html). Where X is one of
  * none - cleared (obsoleted by r651 but can still be present in older
    documents)
 The original classNames of a document are preserved. However, krdwrd classes
-set their background color with the {{{!important}}} flag, so we override any
+set their background color with the <code>!important</code> flag, so we override any
 other specification on this attribute.
 
 ==== Propagation ====
@@ -80,37 +80,36 @@ used here, allowing overriding of tags set in more outer blocks.
 
 Propagation is available in the AddOn via the Utils/Propagate and /Sidebar
 functionality as well as in the app, by merging a document with itself:
-{{{
+<code>
 ./krdwrd -out /tmp/propagated.html -merge /tmp/input.html /tmp/input.html
-}}}
+</code>
 
 == Links to other Sites ==
+* a(nother) WAC comunity site to consolidate efforts and results - among others...   
+http://webascorpus.sourceforge.net
 
-==== http://webascorpus.sourceforge.net ====
-a(nother) WAC comunity site to consolidate efforts and results - among others...   
+* a somewhat similarly spirited approach with respect to page analysis... 
+http://www.cs.uiuc.edu/homes/dengcai2/VIPS/VIPS.html
 
-==== http://www.cs.uiuc.edu/homes/dengcai2/VIPS/VIPS.html ====
-a somewhat similarly spirited approach with respect to page analysis... 
-
-==== http://www.lixto.com/lixto_visual_developer/ ====
-visual development of Web data extraction programs
+* visual development of Web data extraction programs
+http://www.lixto.com/lixto_visual_developer/
 
 === Some Overviews ===
-http://reasoningweb.org/2005/teaching-material/baumgartner-robert_information-extraction-for-the-semantic-web.pdf [[BR]]
-http://www.cs.uic.edu/~liub/Web-Content-Mining-2.pdf
+* http://reasoningweb.org/2005/teaching-material/baumgartner-robert_information-extraction-for-the-semantic-web.pdf
+* http://www.cs.uic.edu/~liub/Web-Content-Mining-2.pdf
 
-=== !ProxyThings ===
+=== Proxy Things ===
 
-==== improvements over wwwoffle we would like: ====
-* the downloaded data on the file system stresses the file-utils when dealing
-  with ''a huge number'' of sites, i.e. not the file system itself is stressed
-  but the tools operating on it (find, ls, etc...).
+==== improvements over wwwoffle ====
+the downloaded data on the file system stresses the file-utils when dealing
+with ''a huge number'' of sites, i.e. not the file system itself is stressed
+but the tools operating on it (find, ls, etc...).
 
-==== http://webteam.archive.org/confluence/display/Heritrix/Home ====
-why not use a well-developed tool to build up a local cache? (well, because -
+* why not use a well-developed tool to build up a local cache? (well, because -
 for the time being - wwwoffle does the job and was easier to set-up. but using
 archive.org's stuff should be considered...) 
+http://webteam.archive.org/confluence/display/Heritrix/Home
 
-==== http://incubator.apache.org/trafficserver/ ====
-in incubation stage - but ambitions... data back-end could be file, partition,
+* in incubation stage - but ambitions... data back-end could be file, partition,
 etc... however, off-line use seems unclear.
+http://incubator.apache.org/trafficserver/
