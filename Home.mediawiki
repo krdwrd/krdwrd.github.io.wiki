@@ -78,21 +78,23 @@ Upon a propagation run, those tags are moved downwards in the DOM to the blocks
 immediately preceding the actual text blocks. Only the closest original tag is
 used here, allowing overriding of tags set in more outer blocks.
 
-Propagation is available in the AddOn via the Utils/Propagate and /Sidebar
-functionality as well as in the app, by merging a document with itself:
+Propagation is available in the AddOn via the <code>Utils/Propagate</code> and
+<code>/Sidebar</code> functionality as well as in the app, by merging a
+document with itself:
+
 <code>
 ./krdwrd -out /tmp/propagated.html -merge /tmp/input.html /tmp/input.html
 </code>
 
 == Links to other Sites ==
-* a(nother) WAC comunity site to consolidate efforts and results - among others...   
-http://webascorpus.sourceforge.net
+a(nother) WAC comunity site to consolidate efforts and results - among others...
+* http://webascorpus.sourceforge.net
 
-* a somewhat similarly spirited approach with respect to page analysis... 
-http://www.cs.uiuc.edu/homes/dengcai2/VIPS/VIPS.html
+a somewhat similarly spirited approach with respect to page analysis...
+* http://www.cs.uiuc.edu/homes/dengcai2/VIPS/VIPS.html
 
-* visual development of Web data extraction programs
-http://www.lixto.com/lixto_visual_developer/
+visual development of Web data extraction programs
+* http://www.lixto.com/lixto_visual_developer/
 
 === Some Overviews ===
 * http://reasoningweb.org/2005/teaching-material/baumgartner-robert_information-extraction-for-the-semantic-web.pdf
@@ -103,9 +105,12 @@ the downloaded data on the file system stresses the file-utils when dealing
 with ''a huge number'' of sites, i.e. not the file system itself is stressed
 but the tools operating on it (find, ls, etc...).
 
-why not use a well-developed tool to build up a local cache? (well, because - for the time being - wwwoffle does the job and was easier to set-up. but using archive.org's stuff should be considered...) 
+why not use a well-developed tool to build up a local cache? (well, because -
+for the time being - wwwoffle does the job and was easier to set-up. but using
+archive.org's stuff should be considered...)
 * http://webteam.archive.org/confluence/display/Heritrix/Home
 
-in incubation stage - but ambitions... data back-end could be file, partition, etc... however, off-line use seems unclear.
+in incubation stage - but ambitions... data back-end could be file, partition,
+etc... however, off-line use seems unclear.
 * http://incubator.apache.org/trafficserver/
 
