@@ -11,7 +11,7 @@ provide visual tools for inspection of results.
 == For People who want to tag Pages ==
 Download the Firefox [[AddOn|Add-on]] for tagging data.
 
-Find help on usage of the Add-on and annotation guidelines in the
+Find help on usage of the [[AddOn|Add-on]] and annotation guidelines in the
 [https://github.com/krdwrd/manual Add-on manual].
 The [[PrivacyPolicy|privacy policy]] explains to which extent private data is
 processed and stored.
@@ -31,7 +31,7 @@ tag a corpus, use it for training, etc.
 === System Components ===
 The different components of the KrdWrd system are
 
- * Firefox AddOn for interactive visual annotation and retrieval of
+ * Firefox [[AddOn|Add-on]] for interactive visual annotation and retrieval of
    auto-tagging results
  * [[XulRunner]] application for batch processing of web pages
  * [[WebProxy]] and [[CgiBin]] infrastructure for providing access to corpora and
@@ -45,7 +45,7 @@ Description of the infrastructure for deployment and the central data pool.
 (path relative to site root)
 
  * trac/ Project management
- * addon/ Firefox AddOn deployment
+ * addon/ Firefox [[AddOn|Add-on]] deployment
  * tutorial/ The tutorial in html and pdf
  * insecure/ Warning page concerning CAcert install - this is the root on
    http://krdwrd.org
@@ -78,7 +78,7 @@ Upon a propagation run, those tags are moved downwards in the DOM to the blocks
 immediately preceding the actual text blocks. Only the closest original tag is
 used here, allowing overriding of tags set in more outer blocks.
 
-Propagation is available in the AddOn via the <code>Utils/Propagate</code> and
+Propagation is available in the [[AddOn|Add-on]] via the <code>Utils/Propagate</code> and
 <code>/Sidebar</code> functionality as well as in the app, by merging a
 document with itself:
 
