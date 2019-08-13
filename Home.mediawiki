@@ -98,18 +98,14 @@ http://www.lixto.com/lixto_visual_developer/
 * http://reasoningweb.org/2005/teaching-material/baumgartner-robert_information-extraction-for-the-semantic-web.pdf
 * http://www.cs.uic.edu/~liub/Web-Content-Mining-2.pdf
 
-=== Proxy Things ===
-
-==== improvements over wwwoffle ====
+=== Proxy Things (improvements over wwwoffle) ===
 the downloaded data on the file system stresses the file-utils when dealing
 with ''a huge number'' of sites, i.e. not the file system itself is stressed
 but the tools operating on it (find, ls, etc...).
 
-* why not use a well-developed tool to build up a local cache? (well, because -
-for the time being - wwwoffle does the job and was easier to set-up. but using
-archive.org's stuff should be considered...) 
-http://webteam.archive.org/confluence/display/Heritrix/Home
+why not use a well-developed tool to build up a local cache? (well, because - for the time being - wwwoffle does the job and was easier to set-up. but using archive.org's stuff should be considered...) 
+* http://webteam.archive.org/confluence/display/Heritrix/Home
 
-* in incubation stage - but ambitions... data back-end could be file, partition,
-etc... however, off-line use seems unclear.
-http://incubator.apache.org/trafficserver/
+in incubation stage - but ambitions... data back-end could be file, partition, etc... however, off-line use seems unclear.
+* http://incubator.apache.org/trafficserver/
+
