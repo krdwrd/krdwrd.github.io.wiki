@@ -9,11 +9,11 @@ Develop a classification engine that learns to automatically annotate pages,
 provide visual tools for inspection of results.
 
 == For People who want to tag Pages ==
-Download the Firefox [AddOn Add-on] for tagging data.
+Download the Firefox [[AddOn|Add-on]] for tagging data.
 
 Find help on usage of the Add-on and annotation guidelines in the
 [https://github.com/krdwrd/manual Add-on manual].
-The [PrivacyPolicy privacy policy] explains to which extent private data is
+The [[PrivacyPolicy|privacy policy]] explains to which extent private data is
 processed and stored.
 
 Try the search function of this site to find help when you run into problems -
@@ -24,7 +24,7 @@ Find out about the [App], how to get it, and get it running, testing it,
 and using it.
 
 == For [http://wacky.sslmit.unibo.it WaCky] People == 
-Have a Look onto the [Corpora corpus] page to learn how to build a corpus,
+Have a Look onto the [[Corpora|corpus]] page to learn how to build a corpus,
 tag a corpus, use it for training, etc.
 
 == For Developers ==
@@ -33,8 +33,8 @@ The different components of the KrdWrd system are
 
  * Firefox AddOn for interactive visual annotation and retrieval of
    auto-tagging results
- * XulRunner application for batch processing of web pages
- * WebProxy and CgiBin infrastructure for providing access to corpora and
+ * [[XulRunner]] application for batch processing of web pages
+ * [[WebProxy]] and [[CgiBin]] infrastructure for providing access to corpora and
    storing annotation results
  * ClPipeline and JamfPipeline feed the SvmClassifier
 
@@ -55,7 +55,7 @@ Description of the infrastructure for deployment and the central data pool.
  * pages/dat/tagged previously tagged pages
 
 AddonDevelopment explains how to get a SVN checkout and directly use it as
-Firefox [AddOn Add-on], without install,
+Firefox [[AddOn|Add-on]], without install,
 
 === KrdWrd Annotation Format ===
 AnnotationFormat specifies how KrdWrd stores annotations in the DOM.
