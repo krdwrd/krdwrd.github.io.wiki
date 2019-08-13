@@ -1,6 +1,5 @@
 # Privacy Policy
-''The KrdWrd project solely collects data that is directly required for
-fulfilling its mission statement. Beyond that, no personal data is stored.''
+**The KrdWrd project solely collects data that is directly required for fulfilling its mission statement. Beyond that, no personal data is stored.**
 
 We carefully evaluated every part of the system to act on this maxim and
 continue to do so with every new development.
@@ -23,7 +22,7 @@ about this in no more than one working day.
 
 ## Access Restrictions
 
-When using an [[http://www.uos.de|UOS]] account to log in, your password is
+When using an [[UOS|http://www.uos.de]] account to log in, your password is
 verified by the central LDAP servers and not stored or otherwise processed on
 the KrdWrd system.
 krdwrd.org itself is part of the university network and administrated
