@@ -1,0 +1,20 @@
+= !KrdWrd {{{ [ˈkæːr̆d ˌvɪr̆d] }}} =
+
+{{{
+#!comment
+origianl link link is dead 
+[[Image(http://www.asn-spatz.de/spatz/seiten/01_img/anmelden.jpg)]] 
+}}}
+
+[[Image(kehrd.jpg, link=http://www.graf-kittsteiner.de/gfx/kehrd.jpg)]]
+
+We clean the web.
+
+Logo and Name are in reference to [http://www.nuernberg.de/presse/mitteilungen/presse_17114.html KEHRD WÄRD], where citizens clean their part of town for the greater good.
+
+The Color comes from the [http://www.cogsci.uni-osnabrueck.de/~severt/PUB/BauerEtc2007_FIASCO.pdf FIASCO] project, a predecessor of !KrdWrd, where we needed a color that does not usually appear on websites for the purpose of creating masks on screen-shots.
+
+Back then, it came into life quite unglamorously, namely, by a hint from priska:  
+  [...]koennte man doch einfach eine Zeile wie [[BR]]
+  {{{ p {background-color: fuchsia}  }}} [[BR]]
+  fuer den Tag p beispielsweise ins style sheet einfuegen.

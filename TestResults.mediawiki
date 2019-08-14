@@ -1,0 +1,36 @@
+AddOn Version: as written in the KrdWrd about dialog
+
+AddOn from SVN: "Last Changed Revision" as reported by {{{svn info}}} in the add-on directory
+
+Gecko Version: goto {{{about:}}} (yes, that is an url), pick up the number behind {{{rv:}}} and the timestamp behind {{{Gecko/}}}.
+
+Platform: from the same source, e.g.:
+
+Build identifier: Mozilla/5.0 (X11; U; '''Linux i686'''; en-US; rv:'''1.9pre''') Gecko/'''2008060104''' Minefield/3.0pre
+
+
+''only enter successful runs of the TestProtocol here - open a ticket otherwise''
+|| Reporter || AddOn Version || Gecko Version || Platform || Date ||
+|| jss || r145 || 2008060104 1.9pre || Linux i686 || 20080618 ||
+|| jss || 0.1.143 || 2008040402 1.8.1.14 || Linux i686 || 20080618 ||
+|| jss || 0.1.141 || 2008052906 1.9 || Windows NT 5.1 || 20080619 ||
+|| jss || 0.1.164 || 2008061004 1.9 || Intel Mac OS X 10.4 || 20080623 ||
+|| egon || 0.1.177 || 2008061004 1.9 || Intel Mac OS X 10.5 || 20080628 ||
+
+
+== Release Testing ==
+
+Platforms: Windows NT 5.+, Linux i686, Intel Mac OS X 10.4+
+
+Gecko: 1.8.1.+, 1.9.+
+
+== Release: 0.2 ==
+
+|| Reporter || AddOn Version || Gecko Version || Platform || Date ||
+|| jss || r273 || 2008040402 1.8.1.14 || Linux i686 || 20080703 ||
+|| jss || r273 || 2008052912 1.9 || Linux i686 || 20080703 ||
+|| egon || r273 || 20070914 1.8.1.7 || Windows NT 5.1; de || 20080705 ||
+|| jss || r273 || 2008052906 1.9 || Windows NT 5.1 || 20080704 ||
+|| jss || r273|| 2008040413 1.8.1.14 || Intel Mac OS X 10.4.11 || 20080706 ||
+|| egon || r273 || 2008061004 1.9 || Intel Mac OS X 10.4.11 || 20080706 ||
+
